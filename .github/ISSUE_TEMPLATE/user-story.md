@@ -1,19 +1,3 @@
----
-name: User Story
-about: Describe this issue template's purpose here.
-title: ''
-labels: ''
-assignees: ''
-
----
-
----
-name: User Story
-about: Describe a feature from the user's perspective
-title: ''
-labels: ''
-assignees: ''
----
 
 **As a** [role]  
 **I need** [function]  
